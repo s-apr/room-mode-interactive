@@ -6,7 +6,7 @@ Created on Fri Aug 22 15:51:54 2025
 """
 
 import matplotlib
-matplotlib.use('QtAgg') # Set the backend BEFORE importing pyplot
+matplotlib.use('QtAgg')
 
 import numpy as np
 import matplotlib.pyplot as plt
